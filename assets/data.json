@@ -1,0 +1,157 @@
+{
+  "repos": [
+    {
+      "name": "Bookshelf.me",
+      "url": "https://bookshelf-ash.vercel.app",
+      "created": "2026-12-15T06:46:00Z",
+      "pushed": "2026-12-18T11:19:35Z",
+      "finished": false,
+      "tech": [
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Vercel",
+        "GitHub Actions",
+        "Three.js",
+        "ESLint",
+        "Prettier",
+        "Vite"
+      ]
+    },
+    {
+      "name": "MLOps_Task1",
+      "url": "https://github.com/aisha-adil/MLOps_Task1",
+      "created": "2025-10-01T18:13:18Z",
+      "pushed": "2026-12-16T10:40:03Z",
+      "finished": false,
+      "tech": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Python",
+        "Docker",
+        "React",
+        "Flask"
+      ]
+    },
+    {
+      "name": "Orli-In",
+      "url": "https://github.com/aisha-adil/Orli-In",
+      "created": "2025-11-19T11:08:40Z",
+      "pushed": "2026-12-16T10:39:25Z",
+      "finished": false,
+      "tech": [
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "React",
+        "Vite",
+        "ESLint"
+      ]
+    },
+    {
+      "name": "Official",
+      "url": "https://github.com/aisha-adil/Official",
+      "created": "2025-03-05T02:57:33Z",
+      "pushed": "2026-12-16T10:35:19Z",
+      "finished": false,
+      "tech": [
+        "JavaScript",
+        "GitHub Actions",
+        "Express",
+        "Node.js"
+      ]
+    },
+    {
+      "name": "Re-engineered_POS",
+      "url": "https://github.com/aisha-adil/Re-engineered_POS",
+      "created": "2025-12-07T14:32:25Z",
+      "pushed": "2026-12-16T10:33:25Z",
+      "finished": false,
+      "tech": [
+        "JavaScript",
+        "Docker",
+        "HTML",
+        "CSS",
+        "React",
+        "ESLint",
+        "Tailwind",
+        "Vite",
+        "Express",
+        "MongoDB",
+        "Node.js"
+      ]
+    },
+    {
+      "name": "mlops_apod_project",
+      "url": "https://github.com/aisha-adil/mlops_apod_project",
+      "created": "2025-11-16T18:08:16Z",
+      "pushed": "2025-11-16T18:36:24Z",
+      "finished": false,
+      "tech": []
+    },
+    {
+      "name": "CodexVerse",
+      "url": "https://github.com/aisha-adil/CodexVerse",
+      "created": "2025-10-24T05:44:06Z",
+      "pushed": "2025-10-24T11:31:25Z",
+      "finished": false,
+      "tech": []
+    },
+    {
+      "name": "MLOps_DVC",
+      "url": "https://github.com/aisha-adil/MLOps_DVC",
+      "created": "2025-10-23T07:14:56Z",
+      "pushed": "2025-10-23T07:18:13Z",
+      "finished": false,
+      "tech": []
+    },
+    {
+      "name": "Artificial-Intelligence---Project-0",
+      "url": "https://github.com/aisha-adil/Artificial-Intelligence---Project-0",
+      "created": "2025-05-09T12:57:41Z",
+      "pushed": "2025-05-11T11:46:58Z",
+      "finished": false,
+      "tech": [
+        "Python"
+      ]
+    },
+    {
+      "name": "WebProject",
+      "url": "https://github.com/aisha-adil/WebProject",
+      "created": "2024-12-08T18:50:19Z",
+      "pushed": "2024-12-08T18:50:19Z",
+      "finished": false,
+      "tech": []
+    },
+    {
+      "name": "project-impossible",
+      "url": "https://github.com/aisha-adil/project-impossible",
+      "created": "2023-03-29T10:26:26Z",
+      "pushed": "2024-12-08T18:48:15Z",
+      "finished": false,
+      "tech": []
+    }
+  ],
+  "tech": [
+    "TypeScript",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Vercel",
+    "GitHub Actions",
+    "Three.js",
+    "ESLint",
+    "Prettier",
+    "Vite",
+    "Python",
+    "Docker",
+    "React",
+    "Flask",
+    "Express",
+    "Node.js",
+    "Tailwind",
+    "MongoDB"
+  ]
+}

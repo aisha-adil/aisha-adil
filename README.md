@@ -10,6 +10,7 @@
 </picture>
 
 <!-- shelf:start -->
+<p align="center"><img src="assets/shelf/end-left.svg?v=97d170e1" alt="" height="300"><img src="assets/shelf/empty-1.svg?v=97d170e1" alt="Coming soon" height="300"><img src="assets/shelf/empty-2.svg?v=97d170e1" alt="Coming soon" height="300"><img src="assets/shelf/empty-3.svg?v=97d170e1" alt="Coming soon" height="300"><img src="assets/shelf/end-right.svg?v=97d170e1" alt="" height="300"></p>
 <!-- shelf:end -->
 
 <picture>
@@ -18,9 +19,11 @@
 </picture>
 
 <!-- card:start -->
+<img src="assets/card.svg?v=a45f1465" alt="Library checkout card listing what I'm working on now" width="100%">
 <!-- card:end -->
 
 <!-- stack:start -->
+<img src="assets/stack.svg?v=a9bcfba8" alt="Tools I've worked with: HTML, CSS, JavaScript, TypeScript, React, Node.js, Express, MongoDB, Tailwind, Three.js, Vite, C++, C#, Python, Flask, MLOps, SDN, Docker, GitHub Actions, Vercel, ESLint, Prettier" width="100%">
 <!-- stack:end -->
 
 <details>
