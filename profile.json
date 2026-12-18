@@ -1,0 +1,85 @@
+{
+  "name": "Ash",
+  "tagline": "Software engineering grad & reader",
+  "volume": "Vol. I · 2026",
+  "intro": [
+    "Hi, I'm Ash.",
+    "I build things for the web",
+    "and read far too many books.",
+    "Right now I'm building a",
+    "3D shelf for all of them."
+  ],
+  "card": {
+    "user": "aisha-adil",
+    "borrower": "Ash",
+    "library": "The Bookshelf Library",
+    "exclude": [
+      "aisha-adil"
+    ],
+    "max": 5,
+    "showPrivate": false
+  },
+  "projects": [],
+  "emptySpines": 3,
+  "tech": {
+    "extra": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "MongoDB",
+      "Express",
+      "React",
+      "Node.js",
+      "C++",
+      "C#",
+      "MLOps",
+      "SDN"
+    ],
+    "hide": []
+  },
+  "finishedTopics": [
+    "finished",
+    "completed"
+  ],
+  "titles": {
+    "Artificial-Intelligence---Project-0": "AI Cipher Solver"
+  },
+  "library": "https://bookshelf-ash.vercel.app",
+  "headings": {
+    "shelf": {
+      "title": "On the Shelf",
+      "sub": "Finished projects. Click a book to open it."
+    },
+    "loan": {
+      "title": "Checked Out",
+      "sub": "What I'm working on right now. Re-stamped from my commits every day."
+    }
+  },
+  "reading": {
+    "title": "Book title",
+    "author": "Author",
+    "note": "One line on what you think so far."
+  },
+  "ratings": [
+    {
+      "name": "Speechless",
+      "meaning": "It changed how I think."
+    },
+    {
+      "name": "Best read of your life",
+      "meaning": "Drop what you're reading and start this."
+    },
+    {
+      "name": "Worth reading",
+      "meaning": "Good. Read it when you get the chance."
+    },
+    {
+      "name": "Don't read",
+      "meaning": "Not worth your time."
+    },
+    {
+      "name": "Don't touch",
+      "meaning": "I warned you."
+    }
+  ]
+}
