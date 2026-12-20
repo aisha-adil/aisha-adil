@@ -19,7 +19,7 @@
 </picture>
 
 <!-- card:start -->
-<img src="assets/card.svg?v=a45f1465" alt="Library checkout card listing what I'm working on now" width="100%">
+<img src="assets/card.svg?v=a0e15919" alt="Library checkout card listing what I'm working on now" width="100%">
 <!-- card:end -->
 
 <!-- stack:start -->

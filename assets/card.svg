@@ -24,7 +24,7 @@
 <line x1="190" y1="108" x2="190" y2="370" stroke="#b5453a" stroke-width="1.2"/><line x1="540" y1="108" x2="540" y2="370" stroke="#b5453a" stroke-width="1.2"/><line x1="710" y1="108" x2="710" y2="370" stroke="#b5453a" stroke-width="1.2"/>
 <g filter="url(#ink)">
 <text x="38" y="179" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(0.1 100 179)">15 DEC 2026</text>
-<text x="548" y="179" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(0.4 610 179)">18 DEC 2026</text>
+<text x="548" y="179" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(0.4 610 179)">19 DEC 2026</text>
 <g transform="rotate(-1.1 790 174)" opacity=".9">
 <rect x="732.5" y="160" width="115" height="26" rx="3" fill="none" stroke="#4b2e83" stroke-width="2"/>
 <text x="790" y="179" text-anchor="middle" font-family="mono" font-size="14" fill="#4b2e83" letter-spacing="1">CHECKED OUT</text>
