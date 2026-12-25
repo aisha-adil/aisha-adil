@@ -24,7 +24,7 @@
 <line x1="190" y1="108" x2="190" y2="370" stroke="#b5453a" stroke-width="1.2"/><line x1="540" y1="108" x2="540" y2="370" stroke="#b5453a" stroke-width="1.2"/><line x1="710" y1="108" x2="710" y2="370" stroke="#b5453a" stroke-width="1.2"/>
 <g filter="url(#ink)">
 <text x="38" y="179" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(0.1 100 179)">15 DEC 2026</text>
-<text x="548" y="179" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(0.4 610 179)">23 DEC 2026</text>
+<text x="548" y="179" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(0.4 610 179)">24 DEC 2026</text>
 <g transform="rotate(-1.1 790 174)" opacity=".9">
 <rect x="732.5" y="160" width="115" height="26" rx="3" fill="none" stroke="#4b2e83" stroke-width="2"/>
 <text x="790" y="179" text-anchor="middle" font-family="mono" font-size="14" fill="#4b2e83" letter-spacing="1">CHECKED OUT</text>
@@ -32,40 +32,40 @@
 </g>
 <text x="202" y="180" font-family="hand" font-size="17" fill="#22304f">Bookshelf.me</text>
 <g filter="url(#ink)">
-<text x="38" y="223" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(-0.6 100 223)">01 OCT 2025</text>
-<text x="548" y="223" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(-1.0 610 223)">16 DEC 2026</text>
-<g transform="rotate(-2.8 790 218)" opacity=".9">
+<text x="38" y="223" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(1.9 100 223)">24 DEC 2026</text>
+<text x="548" y="223" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(-1.1 610 223)">24 DEC 2026</text>
+<g transform="rotate(2.0 790 218)" opacity=".9">
 <rect x="732.5" y="204" width="115" height="26" rx="3" fill="none" stroke="#4b2e83" stroke-width="2"/>
 <text x="790" y="223" text-anchor="middle" font-family="mono" font-size="14" fill="#4b2e83" letter-spacing="1">CHECKED OUT</text>
 </g>
 </g>
-<text x="202" y="224" font-family="hand" font-size="17" fill="#22304f">MLOps_Task1</text>
+<text x="202" y="224" font-family="hand" font-size="17" fill="#22304f">qed-mystery</text>
 <g filter="url(#ink)">
-<text x="38" y="267" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(2.8 100 267)">19 NOV 2025</text>
-<text x="548" y="267" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(-2.4 610 267)">16 DEC 2026</text>
-<g transform="rotate(0.4 790 262)" opacity=".9">
+<text x="38" y="267" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(-0.6 100 267)">01 OCT 2025</text>
+<text x="548" y="267" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(-1.0 610 267)">16 DEC 2026</text>
+<g transform="rotate(-2.8 790 262)" opacity=".9">
 <rect x="732.5" y="248" width="115" height="26" rx="3" fill="none" stroke="#4b2e83" stroke-width="2"/>
 <text x="790" y="267" text-anchor="middle" font-family="mono" font-size="14" fill="#4b2e83" letter-spacing="1">CHECKED OUT</text>
 </g>
 </g>
-<text x="202" y="268" font-family="hand" font-size="17" fill="#22304f">Orli-In</text>
+<text x="202" y="268" font-family="hand" font-size="17" fill="#22304f">MLOps_Task1</text>
 <g filter="url(#ink)">
-<text x="38" y="311" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(0.1 100 311)">05 MAR 2025</text>
-<text x="548" y="311" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(2.5 610 311)">16 DEC 2026</text>
-<g transform="rotate(-2.4 790 306)" opacity=".9">
+<text x="38" y="311" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(2.8 100 311)">19 NOV 2025</text>
+<text x="548" y="311" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(-2.4 610 311)">16 DEC 2026</text>
+<g transform="rotate(0.4 790 306)" opacity=".9">
 <rect x="732.5" y="292" width="115" height="26" rx="3" fill="none" stroke="#4b2e83" stroke-width="2"/>
 <text x="790" y="311" text-anchor="middle" font-family="mono" font-size="14" fill="#4b2e83" letter-spacing="1">CHECKED OUT</text>
 </g>
 </g>
-<text x="202" y="312" font-family="hand" font-size="17" fill="#22304f">Official</text>
+<text x="202" y="312" font-family="hand" font-size="17" fill="#22304f">Orli-In</text>
 <g filter="url(#ink)">
-<text x="38" y="355" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(-2.8 100 355)">07 DEC 2025</text>
-<text x="548" y="355" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(1.1 610 355)">16 DEC 2026</text>
-<g transform="rotate(0.9 790 350)" opacity=".9">
+<text x="38" y="355" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(0.1 100 355)">05 MAR 2025</text>
+<text x="548" y="355" font-family="mono" font-size="15" fill="#4b2e83" transform="rotate(2.5 610 355)">16 DEC 2026</text>
+<g transform="rotate(-2.4 790 350)" opacity=".9">
 <rect x="732.5" y="336" width="115" height="26" rx="3" fill="none" stroke="#4b2e83" stroke-width="2"/>
 <text x="790" y="355" text-anchor="middle" font-family="mono" font-size="14" fill="#4b2e83" letter-spacing="1">CHECKED OUT</text>
 </g>
 </g>
-<text x="202" y="356" font-family="hand" font-size="17" fill="#22304f">Re-engineered_POS</text>
+<text x="202" y="356" font-family="hand" font-size="17" fill="#22304f">Official</text>
 <text x="450" y="402" text-anchor="middle" font-family="mono" font-size="11" fill="#6b5a44" letter-spacing="1">RE-STAMPED AUTOMATICALLY FROM MY COMMITS</text>
 </svg>
